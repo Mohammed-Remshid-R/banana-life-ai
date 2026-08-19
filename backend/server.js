@@ -16,7 +16,7 @@ const __dirname =
 
 const app = express();
 
-const PORT = 5000;
+const PORT = process.env.PORT || 7860;
 
 
 app.use(cors());
@@ -208,7 +208,7 @@ function runPythonPrediction(
 
       const python =
         spawn(
-          "python",
+          "python3",
           [
             scriptPath,
             "--image",

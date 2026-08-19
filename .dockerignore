@@ -15,6 +15,10 @@ venv
 env
 
 data/raw
+data/processed/ripeness
+data/processed/shelf_life
+data/processed/timeseries
+data/interim
 
 tests
 
