@@ -156,6 +156,10 @@ def run_cli_mode(args):
             result = {
                 "is_banana": False,
                 "object_confidence": gate_result["confidence"],
+                "object_top_predictions": gate_result.get(
+                    "top_predictions",
+                    []
+                ),
                 "error": "Image does not appear to contain a banana"
             }
             if args.json:
@@ -181,6 +185,10 @@ def run_cli_mode(args):
         output = {
             "is_banana": True,
             "object_confidence": gate_confidence,
+            "object_top_predictions": gate_result.get(
+                "top_predictions",
+                []
+            ),
             "ripeness": result["class"],
             "ripeness_confidence": result["confidence"],
             "probabilities": {

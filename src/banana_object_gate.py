@@ -62,5 +62,10 @@ def check_banana(
 
         "confidence": float(
             result["confidence"]
+        ),
+
+        "top_predictions": result.get(
+            "top_predictions",
+            []
         )
     }

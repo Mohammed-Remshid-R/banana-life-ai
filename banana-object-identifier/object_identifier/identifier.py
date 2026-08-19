@@ -137,5 +137,6 @@ def is_banana(image):
 
     return {
         "is_banana": prediction["is_banana"],
-        "confidence": prediction["banana_confidence"]
+        "confidence": prediction["banana_confidence"],
+        "top_predictions": prediction["top_predictions"]
     }
