@@ -21,10 +21,6 @@ RUN apt-get update && \
         && rm -rf /var/lib/apt/lists/*
 
 
-# Make "python" available inside Linux/Docker
-RUN ln -s /usr/local/bin/python3 /usr/local/bin/python
-
-
 # Python dependencies
 COPY requirements.txt .
 
