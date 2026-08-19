@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 6
+
+names:
+  - '0.1'
+  - '120.0'
+  - '24.0'
+  - '48.0'
+  - '72.0'
+  - '96.0'

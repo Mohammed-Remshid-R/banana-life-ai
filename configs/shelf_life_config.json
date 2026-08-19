@@ -1,0 +1,37 @@
+{
+    "data": {
+        "raw_dir": "data/raw/Banana Shelf life _150.v1i.yolov8",
+        "processed_dir": "data/processed/shelf_life",
+        "interim_dir": "data/interim/shelf_life",
+        "image_size": 224
+    },
+
+    "classes": {
+        "use_yaml_names": true,
+        "target_unit": "hours"
+    },
+
+    "split": {
+        "train": 0.70,
+        "valid": 0.15,
+        "test": 0.15,
+        "random_seed": 42
+    },
+
+    "feature_extraction": {
+        "ripeness_model": "models/ripeness/best_model.pt",
+        "use_ripeness_probabilities": true,
+        "use_resnet_features": true
+    },
+
+    "training": {
+        "random_seed": 42
+    },
+
+    "output": {
+        "model_dir": "models/shelf_life",
+        "metrics_dir": "artifacts/metrics",
+        "plots_dir": "artifacts/plots",
+        "reports_dir": "artifacts/reports"
+    }
+}

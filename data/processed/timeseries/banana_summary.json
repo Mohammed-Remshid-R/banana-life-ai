@@ -1,0 +1,188 @@
+{
+    "total_bananas": 36,
+    "total_images": 288,
+    "known_day_images": 287,
+    "unknown_day_images": 1,
+    "bananas": {
+        "Banana_ID_001": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_002": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_003": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_004": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_005": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_006": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_007": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_008": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_009": {
+            "image_count": 8,
+            "known_day_count": 7,
+            "unknown_day_count": 1
+        },
+        "Banana_ID_010": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_011": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_012": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_013": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_014": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_015": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_016": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_017": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_018": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_019": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_020": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_021": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_022": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_023": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_024": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_025": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_026": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_027": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_028": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_029": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_030": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_031": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_032": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_033": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_034": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_035": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        },
+        "Banana_ID_036": {
+            "image_count": 8,
+            "known_day_count": 8,
+            "unknown_day_count": 0
+        }
+    }
+}

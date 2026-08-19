@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node
+node_modules/
+
+# Frontend build
+frontend/dist/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Training data
+data/raw/
+
+# Python cache
+.pytest_cache/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Model checkpoints that are NOT production models
+runs/
+wandb/
+
+# Vite cache
+.vite/
+
+# Generated artifacts
+artifacts/
+
+# Large processed/training images
+data/processed/ripeness/**/*.jpg
+data/processed/ripeness/**/*.jpeg
+data/processed/ripeness/**/*.png
+data/processed/shelf_life/**/*.jpg
+data/processed/shelf_life/**/*.jpeg
+data/processed/shelf_life/**/*.png
+data/processed/timeseries/**/*.jpg
+data/processed/timeseries/**/*.jpeg
+data/processed/timeseries/**/*.png
+
+# Generated ML feature arrays
+data/processed/shelf_life/features/
+
+# Large dataset labels
+data/processed/shelf_life/train/labels/
+data/processed/shelf_life/test/labels/
+data/processed/shelf_life/valid/labels/
+
+# Large intermediate dataset images
+data/interim/**/*.jpg
+data/interim/**/*.jpeg
+data/interim/**/*.png
