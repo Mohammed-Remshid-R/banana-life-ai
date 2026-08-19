@@ -16,7 +16,7 @@ const __dirname =
 
 const app = express();
 
-const PORT = process.env.PORT || 7860;
+const PORT = process.env.PORT || 10000;
 
 
 app.use(cors());
@@ -331,6 +331,7 @@ app.use(
 
 app.listen(
   PORT,
+  "0.0.0.0",
   () => {
 
     console.log(
