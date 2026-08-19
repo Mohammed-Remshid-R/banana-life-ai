@@ -208,7 +208,7 @@ function runPythonPrediction(
 
       const python =
         spawn(
-          "python3",
+          "python",
           [
             scriptPath,
             "--image",
